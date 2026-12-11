@@ -1,0 +1,16 @@
+# 原始与清洗数据（不随仓库上传，README 记录数据来源）
+**/data/raw/*
+**/data/processed/*
+!**/data/raw/.gitkeep
+!**/data/processed/.gitkeep
+
+# Python 虚拟环境与缓存
+**/.venv/
+**/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# 系统
+.DS_Store

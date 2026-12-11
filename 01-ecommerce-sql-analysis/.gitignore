@@ -1,0 +1,13 @@
+# 原始与清洗数据（不随仓库上传，README 记录数据来源）
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
