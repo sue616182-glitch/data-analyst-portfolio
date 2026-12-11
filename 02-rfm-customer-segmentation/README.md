@@ -90,9 +90,9 @@ python3 main.py
 - 各群体 R/F/M 对比
 - 客户频次与消费金额分布（按群体着色）
 
-发布到 Tableau Public 后，将看板链接填入下方；同时在 `outputs/figures/` 保留截图作为静态展示。
+发布到 Tableau Public 的看板链接见下方；本地分析图表保留在 `outputs/figures/` 作为静态展示。
 
-- Tableau 看板链接：（待发布后填写）
+- Tableau 看板：https://public.tableau.com/views/RFM_17970017126820/1?:language=zh-CN
 
 ## 九、技术栈
 
