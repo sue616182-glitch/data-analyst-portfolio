@@ -16,7 +16,7 @@
 ### 02 · 基于 RFM 的电商客户价值分群
 [`02-rfm-customer-segmentation/`](02-rfm-customer-segmentation/)
 
-在交易数据基础上构建 RFM 客户价值模型，结合 K-Means 对客户分层，刻画各群体画像，并为差异化营销与流失召回提供数据依据。
+基于清洗后的交易明细构建 RFM 客户价值模型，通过 K-Means 将 5,853 名客户分为高价值、中等潜力、近期新客、沉睡流失四类，刻画群体画像并给出分层方向，同时导出 Tableau 可连接的分群结果表。
 
 ### 03 · 营销活动 A/B 实验效果分析
 [`03-ab-test-analysis/`](03-ab-test-analysis/)
@@ -29,7 +29,7 @@
 |---|---|
 | 取数与处理 | SQL 多表关联 / 聚合 / 窗口函数，Pandas 清洗与 EDA |
 | 分析方法 | RFM 模型、客户分群（K-Means）、假设检验、置信区间、业务指标拆解 |
-| 可视化 | Matplotlib、Seaborn、Streamlit / Tableau |
+| 可视化 | Matplotlib、Seaborn、Tableau |
 | 工具 | Git、Jupyter Notebook、Excel |
 
 ## 数据来源
